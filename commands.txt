@@ -1,0 +1,18 @@
+Here are the exact commands, from the project's src folder (D:\College\AI Modified Project\robotic-arm-trajectory-simulation\src):
+
+1. Install dependencies (one-time):
+
+
+cd "D:\College\AI Modified Project\robotic-arm-trajectory-simulation\src"
+pip install -r requirements.txt
+2. Launch CoppeliaSim with the scene pre-loaded:
+
+
+& "C:\Program Files\CoppeliaRobotics\CoppeliaSimEdu\coppeliaSim.exe" "D:\College\AI Modified Project\robotic-arm-trajectory-simulation\src\robot_kinematic_model_traj.ttt"
+Wait for the window to fully load (robot arm + pipe visible in the 3D view). You do not need to click the Play ▶ button yourself — the script starts/stops the simulation for you.
+
+3. In a separate terminal, run the trajectory script:
+
+
+cd "D:\College\AI Modified Project\robotic-arm-trajectory-simulation\src"
+python visualiseRobotInCoppeliaSIM.py
